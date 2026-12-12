@@ -24,4 +24,4 @@ I used generative AI tools, including ChatGPT, as learning resources while worki
 7. Project 7 Chapter 16: Natural Language Processing<br>
 
 ## Link to the Project Notebooks<br>
-[View My AI for Business Portfolio on Google Drive][(PASTE_PREETHIS_GOOGLE_DRIVE_FOLDER_LINK_HERE)](https://drive.google.com/drive/folders/1mZqfjg7BVmqWybKQACT_HhDN6NUiuaLy?usp=sharing)
+[View My AI for Business Portfolio on Google Drive](https://drive.google.com/drive/folders/1mZqfjg7BVmqWybKQACT_HhDN6NUiuaLy)
